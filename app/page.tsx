@@ -18,7 +18,7 @@ export default function Home() {
     {
       id: 'starter',
       name: 'Starter',
-      price: '₹1800',
+      price: '₹2000',
       period: '/3months',
       features: [
         'Access to all equipment',
@@ -28,7 +28,7 @@ export default function Home() {
     {
       id: 'elite',
       name: 'Elite',
-      price: '₹2200',
+      price: '₹2500',
       period: '/3months',
       features: [
         'Everything in Starter',
